@@ -31,6 +31,23 @@ Web-based parking management system developed during my research internship.
 - **Stack:** HTML, CSS, JavaScript, PHP, MySQL
 - **Features:** Parking slot monitoring, vehicle-type-based allocation, automated parking fee calculation, entry-exit records.
 
+  
+
+### 💬 Discord Clone
+
+A full-stack real-time communication application inspired by Discord, featuring group-based messaging and database-backed message management.
+
+Tech Stack: React.js, HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Mongoose, Socket.IO, JWT, and bcrypt.js.
+
+Key Highlights:
+
+- Developed backend APIs for users, groups, and messages.
+- Integrated MongoDB for persistent data storage.
+- Implemented JWT-based authentication and password hashing.
+- Enabled real-time messaging using Socket.IO.
+
+🔗 "View Source Code" (https://github.com/Meghanaaa999/Discord-Clone)
+
 ---
 
 ## 💻 Technical Skills
