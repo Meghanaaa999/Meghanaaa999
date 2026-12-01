@@ -70,6 +70,4 @@ Web-based parking management system developed during a research internship.
 
 ---
 
-## GitHub Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Meghanaaa999&theme=minimal)
+*Open to Software Engineering internships and entry-level opportunities. Always learning, always building.*
