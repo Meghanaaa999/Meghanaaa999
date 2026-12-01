@@ -70,7 +70,6 @@ Web-based parking management system developed during a research internship.
 
 ---
 
-## GitHub Stats
+## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Meghanaaa999&show_icons=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Meghanaaa999&layout=compact&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Meghanaaa999&hide_border=true)
